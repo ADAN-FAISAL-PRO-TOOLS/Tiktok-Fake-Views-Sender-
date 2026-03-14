@@ -1,0 +1,11 @@
+1 -- this tool open automatically 
+
+2 -- just click main.py 
+
+3 -- please enter tiktok video url 
+
+4 -- you want to use proxies Y/N your choice 
+
+5 -- and chose speed option & fast & medium & low 
+
+6 -- and lets bomb....!
